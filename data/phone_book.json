@@ -6,12 +6,70 @@
         "name": [
           "Airpods Pro 2"
         ],
-        "file": "Airpods Pro 2 100dB",
-        "suffix": "Airpods Pro 2",
+        "file": [
+          "Airpods Pro 2 97dB",
+          "Airpods Pro 2 94dB",
+          "Airpods Pro 2 91dB",
+          "Airpods Pro 2 87dB",
+          "Airpods Pro 2 84dB",
+          "Airpods Pro 2 81dB",
+          "Airpods Pro 2 78dB",
+          "Airpods Pro 2 73dB",
+          "Airpods Pro 2 70dB",
+          "Airpods Pro 2 66dB"
+        ],
+        "suffix": [
+          "97dB",
+          "94dB",
+          "91dB",
+          "87dB",
+          "84dB",
+          "81dB",
+          "78dB",
+          "73dB",
+          "70dB",
+          "66dB"
+        ],
         "variants": [
           {
-            "suffix": "Airpods Pro 2",
-            "file": "Airpods Pro 2 100dB"
+            "suffix": "97dB",
+            "file": "Airpods Pro 2 97dB"
+          },
+          {
+            "suffix": "94dB",
+            "file": "Airpods Pro 2 94dB"
+          },
+          {
+            "suffix": "91dB",
+            "file": "Airpods Pro 2 91dB"
+          },
+          {
+            "suffix": "87dB",
+            "file": "Airpods Pro 2 87dB"
+          },
+          {
+            "suffix": "84dB",
+            "file": "Airpods Pro 2 84dB"
+          },
+          {
+            "suffix": "81dB",
+            "file": "Airpods Pro 2 81dB"
+          },
+          {
+            "suffix": "78dB",
+            "file": "Airpods Pro 2 78dB"
+          },
+          {
+            "suffix": "73dB",
+            "file": "Airpods Pro 2 73dB"
+          },
+          {
+            "suffix": "70dB",
+            "file": "Airpods Pro 2 70dB"
+          },
+          {
+            "suffix": "66dB",
+            "file": "Airpods Pro 2 66dB"
           }
         ]
       }
