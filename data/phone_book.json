@@ -1,10 +1,46 @@
 [
   {
+    "name": "Apple",
+    "phones": [
+      {
+        "name": [
+          "Airpods Pro 2 (Use ISO11904-2)"
+        ],
+        "file": "Airpods Pro 2 (Use ISO11904-2)",
+        "variants": [
+          {
+            "description": "Different volumes: From -0 to -9",
+            "samples": {
+              "count": 10,
+              "display": [
+                "avg",
+                "curves",
+                "fill"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
     "name": "Crinear",
     "phones": [
       {
         "name": [
           "Nightfall"
+        ],
+        "file": [
+          "Nightfall Stock Shortwide",
+          "Nightfall Stock Black Core",
+          "Nightfall Spinfit W1",
+          "Nightfall Spinfit Neo"
+        ],
+        "suffix": [
+          "Stock Shortwide",
+          "Stock Black Core",
+          "Spinfit W1",
+          "Spinfit Neo"
         ],
         "variants": [
           {
@@ -63,6 +99,7 @@
         "name": [
           "Bluelover"
         ],
+        "file": "Bluelover",
         "variants": [
           {
             "file": "Bluelover",
@@ -84,6 +121,7 @@
         "name": [
           "Celest Wyvern"
         ],
+        "file": "Kinera Celest Wyvern",
         "variants": [
           {
             "file": "Kinera Celest Wyvern",
@@ -105,6 +143,14 @@
       {
         "name": [
           "Castor Pro"
+        ],
+        "file": [
+          "KZ Castor Pro All On",
+          "KZ Castor Pro All off"
+        ],
+        "suffix": [
+          "All On",
+          "All Off"
         ],
         "variants": [
           {
@@ -140,6 +186,7 @@
         "name": [
           "Blessing2"
         ],
+        "file": "Blessing2",
         "variants": [
           {
             "file": "Blessing2",
@@ -162,6 +209,7 @@
         "name": [
           "Studio4"
         ],
+        "file": "Studio4",
         "variants": [
           {
             "file": "Studio4",
@@ -184,6 +232,7 @@
         "name": [
           "One"
         ],
+        "file": "One",
         "variants": [
           {
             "file": "One",
@@ -205,6 +254,7 @@
         "name": [
           "Hexa"
         ],
+        "file": "Hexa",
         "variants": [
           {
             "file": "Hexa",
