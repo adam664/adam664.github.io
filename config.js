@@ -24,7 +24,7 @@ const CONFIG = {
     },
     BASELINE_LABEL: {
       LOCATION: "TOP_LEFT",
-      POSITION: { LEFT: "0", RIGHT: "25", UP: "0", DOWN: "" },
+      POSITION: { LEFT: "0", RIGHT: "25", UP: "7", DOWN: "" },
       TEXT_SIZE: "10px",
       TEXT_WEIGHT: "500",
     },
