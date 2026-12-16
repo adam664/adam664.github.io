@@ -16,13 +16,16 @@ const CONFIG = {
     LABEL: {
       LOCATION: "BOTTOM_LEFT",
       POSITION: { LEFT: "0", RIGHT: "25", UP: "7", DOWN: "0" },
-      TEXT_SIZE: "12px",
+      TEXT_SIZE: "10px",
       TEXT_WEIGHT: "600",
+      ENLARGE_ON_PHONE: false,
+      MAX_ROWS: 10,
+      BACKGROUND_OPACITY: 0.8,
     },
     BASELINE_LABEL: {
       LOCATION: "TOP_LEFT",
-      POSITION: { LEFT: "0", RIGHT: "25", UP: "7", DOWN: "0" },
-      TEXT_SIZE: "12px",
+      POSITION: { LEFT: "0", RIGHT: "25", UP: "0", DOWN: "" },
+      TEXT_SIZE: "10px",
       TEXT_WEIGHT: "500",
     },
     RIG_DESCRIPTION: " ",
@@ -115,6 +118,7 @@ const CONFIG = {
     ],
     CURVE_COLOR_PALETTE_RANDOMIZE: false,
     TARGET_TRACE_DASH: [],
+    TARGET_TRACE_COLOR: [],
   },
   // Topbar Link List
   TOPBAR: {
